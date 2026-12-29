@@ -1,4 +1,4 @@
-# AWS S3 – Beginner Step-by-Step Guide
+# AWS S3 Beginner Step-by-Step Guide
 
 ## Step 1: Create a Public Bucket
 
@@ -70,8 +70,6 @@ To fix this write one policy
    - Block public bucket policies
 4. Save changes if you made updates.
 
----
-
 #### Step 2: Add a Bucket Policy for Public Access
 
 Even if Block Public Access is disabled, objects may still not be public. You need a bucket policy:
@@ -122,10 +120,8 @@ Even if Block Public Access is disabled, objects may still not be public. You ne
 - Enable Versioning:
   1. Go to bucket → Properties → Bucket Versioning → edit→ Enable→Save changes
 - Deleted objects remain as previous versions
-
 - click on Show Version enable
 - Show Versions: Click Show versions in the bucket to view old objects
-
 - Later select the Delete maker object and permently delete it
 - Then select the mp4 file delete it
 
@@ -746,4 +742,153 @@ Nothing else to do here yet.
 3. Click Upload
 4. Add any file → Upload
 
-<text color="success"
+<text color="success" weight="medium">File uploaded.</text>
+
+---
+
+## STEP 5 — Use the Access Point (Console Only)
+
+You will “use” the access point by setting permissions so only specific users/services can access via this access point.
+
+Here’s how:
+
+1. Go to Access Points → my-demo-accesspoint
+2. Click Access Point Policy
+3. Click Edit
+4. Paste the simple policy below:
+
+### Beginner-Friendly Read-Only Policy
+
+This allows any IAM user in your account to read objects using the access point.
+
+Replace <ACCOUNT-ID> with your AWS account ID.
+
+```json
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Effect": "Allow",
+      "Principal": "*",
+      "Action": "s3:GetObject",
+      "Resource": "arn:aws:s3:us-east-1:<ACCOUNT-ID>:accesspoint/my-demo-accesspoint/object/*"
+    }
+  ]
+}
+```
+
+Click Save changes.
+
+---
+
+## STEP 6 — Test Access (Console Only)
+
+Since we are NOT using CLI:
+
+You test access by assigning a permission to another IAM user.
+
+Example test:
+
+Create a new test IAM user:
+
+1. Go to IAM
+2. Create user:
+3. test-read-user
+4. Give no S3 bucket permissions (important!)
+5. Log in as this user (use IAM sign-in link)
+
+Now test:
+
+1. Go to S3
+2. Try to open the bucket directly → ❌ Access denied
+3. Go to Access Points → my-demo-accesspoint
+4. Click Objects
+5. You will now see the objects → ✔ Access granted via Access Point
+
+<text color="success" weight="medium">This proves the Access Point works and provides access separately from the bucket.</text>
+
+---
+
+## IAM User Policy
+
+## Bucket Policy
+
+## Access Point Policy
+
+### Policy 1 (List & AccessPoint Permissions — for iam user)
+
+```json
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "VisualEditor0",
+      "Effect": "Allow",
+      "Action": [
+        "s3:GetAccessPoint",
+        "s3:ListAllMyBuckets",
+        "s3:ListAccessPoints",
+        "s3:ListMultiRegionAccessPoints",
+        "s3:ListBucket"
+      ],
+      "Resource": "*"
+    }
+  ]
+}
+```
+
+---
+
+### Policy 2 (Bucket Access With Conditions for bucket opolicy)
+
+```json
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Effect": "Allow",
+      "Principal": {
+        "AWS": "*"
+      },
+      "Action": "*",
+      "Resource": [
+        "arn:aws:s3:::demo-bucket-permissions",
+        "arn:aws:s3:::demo-bucket-permissions/*"
+      ],
+      "Condition": {
+        "StringEquals": {
+          "s3:DataAccessPointAccount": "364657694739"
+        }
+      }
+    }
+  ]
+}
+```
+
+---
+
+### Policy 3 (Specific User Access to Access Point — for access point policy)
+
+```json
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "Statement1",
+      "Effect": "Allow",
+      "Principal": {
+        "AWS": "arn:aws:iam::364657694739:user/datauser1"
+      },
+      "Action": [
+        "s3:GetObject",
+        "s3:PutObject"
+      ],
+      "Resource": "arn:aws:s3:us-east-1:364657694739:accesspoint/datauser1-ap/object/dataset1/*"
+    }
+  ]
+}
+```
+
+---
+
+If you want these formatted, explained, or converted into IAM Role policies, Bucket policies, or Access Point policies, just tell me!
