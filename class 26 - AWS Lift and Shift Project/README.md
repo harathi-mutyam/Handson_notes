@@ -1,8 +1,15 @@
 # AWS Lift And Shift Project – Hands-on Practical Notes
+<img width="940" height="342" alt="image" src="https://github.com/user-attachments/assets/15432df4-174d-446a-a742-3e12175b7ce3" />
+<img width="940" height="392" alt="image" src="https://github.com/user-attachments/assets/bfdb027c-e38d-46a3-b738-67d8c1b8e1fc" />
+<img width="940" height="519" alt="image" src="https://github.com/user-attachments/assets/76ba4f0e-f84f-452f-9950-e4896fd048fe" />
+<img width="940" height="448" alt="image" src="https://github.com/user-attachments/assets/537061aa-7328-4f86-a42d-702dc5ec9d18" />
+<img width="940" height="442" alt="image" src="https://github.com/user-attachments/assets/8736a878-4013-43e0-8d4b-62bf8237c425" />
 
 Apache tomcat is application server in our application
 
 Artifacts is the final product of our source code
+<img width="940" height="606" alt="image" src="https://github.com/user-attachments/assets/b3fdb71d-61a1-4e2e-bfde-8dff05284723" />
+<img width="897" height="664" alt="image" src="https://github.com/user-attachments/assets/62f65daa-d72f-4eef-84f2-dd0804348839" />
 
 ---
 
@@ -352,6 +359,7 @@ make changes in godaddy.com
 go to godaddy.com →select doman→DNS→ Add New Record →choose Type: CNAME ,Name : cname name and value: cname value paste there in godaddy.com
 
 I have so many doubts r53 in this section later I will check it
+<img width="940" height="562" alt="image" src="https://github.com/user-attachments/assets/6c51cf18-9d6d-454e-ace3-189066266ceb" />
 
 ### Install Tools Using Chocolatey
 
@@ -411,13 +419,16 @@ copy this url https://github.com/hkhcoder/vprofile-project.git from git hub
 
 go to D Drive create a folder with name awsliftandshift folder
 
-Go to visual studio code→click on source Control symbol →click on clone repository →paste the url https://github.com/hkhcoder/vprofile-project.git here in search box→select ur location where u have created in d folder awsliftandshift →open→u will get the vprofile project here
+Go to visual studio code→click on source Control symbol <img width="47" height="63" alt="image" src="https://github.com/user-attachments/assets/33c332c5-d666-4e81-8eb7-372c6e82f2be" />
+→click on clone repository →paste the url https://github.com/hkhcoder/vprofile-project.git here in search box→select ur location where u have created in d folder awsliftandshift →open→u will get the vprofile project here
 
 ### Modify application.properties
 
 Under project→src→main→resources→application.properities(here all the details of applications)→
 
 In R53 name is like db01.vprofile.in so replace at jdbc.url section dbo1 with db01.vprofile.in of application.properties
+<img width="678" height="91" alt="image" src="https://github.com/user-attachments/assets/f8702ff9-01c5-4d2b-aa5e-637d584c09ca" />
+<img width="940" height="59" alt="image" src="https://github.com/user-attachments/assets/51e3a043-ce6d-475d-ab86-f45a5cc1304c" />
 
 replace mc01 with mc01 with mc01.vprofile.in
 
@@ -429,7 +440,9 @@ replace rmq01 with rmq01 with rmq01.vprofile.in
 
 press ctrl s to save
 
-click on local on bottom → search box on the top→select awsliftandshift cloud related one →
+click on local <img width="47" height="63" alt="image" src="https://github.com/user-attachments/assets/f3844d1e-9eab-4cdb-8927-dcd473869c07" />
+on bottom → search box on the top→select awsliftandshift cloud related one →<img width="193" height="106" alt="image" src="https://github.com/user-attachments/assets/fc887210-8855-4ad8-b1ce-bbde5ef38a5a" />
+
 
 target folder was created observe it
 
@@ -490,6 +503,7 @@ aws s3 ls s3://vprofile-artifact-lift
 ```
 
 go to aws console →s3→select ur bucket→ur project archive file was copies here observe it
+<img width="940" height="725" alt="image" src="https://github.com/user-attachments/assets/a9e54eb6-5a40-433b-9af2-42feb1228c7a" />
 
 Upto this step was completed
 
@@ -549,6 +563,7 @@ check wheather it is working or not in the browser →paste the public ip of app
 create a taeget group
 
 select instances→name : vprofile-tg→protocol : HTTP and port number : 8080→
+<img width="940" height="352" alt="image" src="https://github.com/user-attachments/assets/8e9ba864-7e20-4950-b413-4234d5f9c718" />
 
 Advanced health check settings:choose override →8080→next→select app-server→include as pending below→next→create a target group
 
@@ -620,9 +635,11 @@ Later enter →username: admin_vp password: admin_vp
 
 Click on Rabbitmq and click on all users→click on any user→ For first time
 
-U will get this
+YOU will get this
+<img width="940" height="136" alt="image" src="https://github.com/user-attachments/assets/20750fd8-d752-466e-8819-ec3ef40661eb" />
 
 Go back and Click on same user again.u will get data from cache
+<img width="940" height="207" alt="image" src="https://github.com/user-attachments/assets/c39c7ea7-1a31-4fea-a7f6-b56416a3ad1d" />
 
 ---
 
@@ -702,6 +719,7 @@ https:// vprofile.ehmuyam.xyz
 Once it loads, you can simply type vprofile.ehmuyam.xyz and it will automatically redirect to the secure HTTPS version.
 
 ---
+<img width="940" height="562" alt="image" src="https://github.com/user-attachments/assets/9bd5bcbf-1bce-4a14-b182-018fbd34e411" />
 
 ## CLEANUP PROCESS
 
