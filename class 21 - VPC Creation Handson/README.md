@@ -331,6 +331,9 @@ ssh -i amazonlinux.pem ec2-user@<private-ip>
 
 After running this command, you will switch to private server or instance.
 
+<img width="940" height="424" alt="image" src="https://github.com/user-attachments/assets/2d7dc4fc-a8a5-4fe4-a160-9b283d3779e0" />
+
+
 ```bash
 sudo -i
 ```
@@ -581,8 +584,10 @@ Press Ctrl and Z.
 ---
 
 # Part 3 – Additional VPC Reference Notes
+<img width="940" height="574" alt="image" src="https://github.com/user-attachments/assets/5e4acf7a-52d9-48a9-90b5-9e78537ac614" />
 
 ## Boston Host
+<img width="940" height="607" alt="image" src="https://github.com/user-attachments/assets/555edb77-f95b-4607-81f1-cfa5706dca01" />
 
 2nd pic for Boston host.
 
