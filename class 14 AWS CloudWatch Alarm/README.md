@@ -86,8 +86,10 @@ nohup stress -c 4 -t 300 &
 ```
 
 2. Observe alarm in CloudWatch → state should changed to In ALARM (from OK or insufficient date to In Alarm)
+<img width="940" height="208" alt="image" src="https://github.com/user-attachments/assets/941b0986-963f-432d-9633-b8dbd055be1d" />
 
 3. Verify EC2 action occurred (rebooted) and SNS notification received. Or in bash you can see the connection closed by remote host
+<img width="940" height="153" alt="image" src="https://github.com/user-attachments/assets/ec818964-5ce3-4946-9250-c47d87765a11" />
 
 ---
 
