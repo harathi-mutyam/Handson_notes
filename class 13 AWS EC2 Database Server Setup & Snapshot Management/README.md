@@ -136,6 +136,7 @@ Restore from snapshot:
 Again go to volumes follow the below procedure
 
 Volumes→select Volume→actions→attach volume→under Instnace : Choose your running EC2 instance)→ Set Device Name (e.g.from f-p /dev/sdi, /dev/sdf, /dev/sdg, etc.)anyone is ok here
+<img width="940" height="306" alt="image" src="https://github.com/user-attachments/assets/a605ade6-52d9-4a01-8f71-7abbb11cb552" />
 
 ## 11. Mount the Restored Volume
 
@@ -166,6 +167,7 @@ systemctl status mariadb
    Value: copy-snap
 
 4. Verify snapshot appears in the destination region(mumbai)
+<img width="940" height="170" alt="image" src="https://github.com/user-attachments/assets/36af5d28-3fe8-4b60-b83f-b325cc715fa5" />
 
 Click on green link then u can see the copied snapshots
 
