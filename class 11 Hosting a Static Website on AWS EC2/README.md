@@ -296,6 +296,7 @@ For this:
 4. Under **Network Settings**, select an existing security group.
 5. That group must have a port number (80), so I selected `cutomcreatedsecuritygroup`.
 6. Check the below image.
+<img width="940" height="409" alt="image" src="https://github.com/user-attachments/assets/d99777d2-04ce-4b4a-8b4d-b6a4a9e4c686" />
 
 In this security group I have created all ports with inbound rules. Check the above notes How to create custom created security group.
 
@@ -305,7 +306,7 @@ Finally select **Create Instance**.
 
 Go to **Instances** → Select the recently created instance and copy the Public IP.
 
-Now go to Git Bash.
+**Now go to Git Bash.**
 
 ```bash
 ssh -i Downloads/linuxkeytest.pem ubuntu@<public-ip>
@@ -354,6 +355,7 @@ systemctl status apache2
 # Purpose:
 # Checks whether the Apache service is running.
 ```
+<img width="940" height="312" alt="image" src="https://github.com/user-attachments/assets/4fbd84bc-65d9-4176-9744-72ecd84fb066" />
 
 ## 13. Download a Website Template from Tooplate
 
@@ -366,6 +368,7 @@ Go to `tooplate.com`.
 5. Go to the **Network** tab.
 6. Click Download.
 7. Copy the URL of the ZIP file.
+<img width="940" height="423" alt="image" src="https://github.com/user-attachments/assets/5a42dc83-209d-4494-b366-58e472c4c6e9" />
 
 Copy the Request URL, for example:
 
@@ -374,6 +377,8 @@ https://www.tooplate.com/zip-templates/2137_barista_cafe.zip
 ```
 
 ## 14. Download the ZIP File in Git Bash
+open Gitbash 
+<img width="940" height="326" alt="image" src="https://github.com/user-attachments/assets/c039a27c-6aff-4ef0-99cc-9740c6d06205" />
 
 ```bash
 wget https://www.tooplate.com/zip-templates/2137_barista_cafe.zip
@@ -420,6 +425,7 @@ cp -r 2137_barista_cafe/* /var/www/html/
 ```
 
 `/var/www/html/` all files of website saved in that location.
+<img width="940" height="114" alt="image" src="https://github.com/user-attachments/assets/09071dcd-3ade-40cc-8bd4-05c45905c462" />
 
 ### List Apache Web Root Files
 
@@ -429,6 +435,7 @@ ls /var/www/html/
 # Purpose:
 # Lists all website files saved in the Apache web root directory.
 ```
+<img width="940" height="56" alt="image" src="https://github.com/user-attachments/assets/64a8f0d9-3a84-4eab-8e13-bef5a2d3e54c" />
 
 ## 16. Verify Apache Processes
 
@@ -438,6 +445,7 @@ ps -ef | grep apache2
 # Purpose:
 # Displays the Apache processes.
 ```
+<img width="940" height="92" alt="image" src="https://github.com/user-attachments/assets/fb8c56df-e1e5-45f2-8b5b-5fd4ec0d147c" />
 
 Copy the root user process ID. Here it is `2260`.
 
@@ -449,6 +457,7 @@ ss -tunlp | grep 2260
 # Purpose:
 # Checks the listening port associated with the Apache root process ID.
 ```
+<img width="940" height="60" alt="image" src="https://github.com/user-attachments/assets/7c183623-5f62-4ad0-8ca1-651eb63791de" />
 
 If you get `*:80` after running the above command, the procedure was successful.
 
@@ -462,6 +471,8 @@ If you get `*:80` after running the above command, the procedure was successful.
 ```text
 http://<public-ip>:80
 ```
+<img width="940" height="135" alt="image" src="https://github.com/user-attachments/assets/4fcbb34e-71d3-44b5-a0a2-9d9c01115452" />
+<img width="940" height="299" alt="image" src="https://github.com/user-attachments/assets/c783f277-322e-4ab2-839d-4179525a868e" />
 
 ## 18. Exit from Git Bash
 
