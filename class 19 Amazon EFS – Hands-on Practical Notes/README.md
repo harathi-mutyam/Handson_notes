@@ -156,7 +156,7 @@ Create a backup directory.
 mkdir /tmp/images-backup
 ```
 
-Move images to the backup directory.
+**Move images to the backup directory.**
 
 ```bash
 mv img/* /tmp/images-backup/
@@ -167,6 +167,7 @@ ls img/
 ```
 
 Go to EFS → Click on your file → Click on Attach → Observe the EFS mount command.
+<img width="940" height="267" alt="image" src="https://github.com/user-attachments/assets/2b47466f-3fbc-4f7d-a472-a7c417caac55" />
 
 ---
 
@@ -385,6 +386,7 @@ file-system-id:/ efs-mount-point efs _netdev,noresvport,tls,accesspoint=access-p
 ```
 
 Replace `file-system-id`, `efs-mount-point` and `access-point-id`.
+<img width="940" height="148" alt="image" src="https://github.com/user-attachments/assets/82fb4084-06a0-451b-a6bc-e7bbd7d8ae86" />
 
 ---
 
@@ -421,6 +423,7 @@ ls img/
 You can see the image whatever you created in server2.
 
 Go to second EC2 Git Bash, unmount it and you can create once more mount point at EFS folder.
+<img width="727" height="353" alt="image" src="https://github.com/user-attachments/assets/a0cb8aeb-8cc9-46fd-9f09-6a397ab54105" />
 
 ```bash
 cd
