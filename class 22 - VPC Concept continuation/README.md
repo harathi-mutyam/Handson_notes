@@ -630,6 +630,9 @@ To avoid charges:
 Create security group for private server only in 2nd VPC add in inbound rule:
 
 ---
+<img width="939" height="1253" alt="image" src="https://github.com/user-attachments/assets/1c15fe03-7a86-4b7f-8462-62c4c56bdb11" />
+<img width="939" height="1253" alt="image" src="https://github.com/user-attachments/assets/af86f2ec-ed1f-45fc-bcca-41b639f7bfa9" />
+<img width="939" height="1253" alt="image" src="https://github.com/user-attachments/assets/ed9aa6b2-f772-4a84-a2a7-45987a4a8245" />
 
 ## 1. VPC Peering Basics (Very Simple)
 
