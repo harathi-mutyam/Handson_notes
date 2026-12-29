@@ -232,18 +232,26 @@ umount /var/www/html/images
 Select **Create Volume** → Give size `5GB` → Select availability zone where EC2 instance created, for example: `us-east-1a` → Under Tags provide key as `Name` and value `webvol` → Create Volume.
 
 See the below images.
+<img width="940" height="499" alt="image" src="https://github.com/user-attachments/assets/ab9301c5-3d18-45bf-b9ae-01919b7adda4" />
+<img width="940" height="215" alt="image" src="https://github.com/user-attachments/assets/43648a52-a8c3-48a9-a5cd-ff7f7c752b8a" />
 
 EC2 instance and volume must be in the same Availability Zone.
+<img width="940" height="295" alt="image" src="https://github.com/user-attachments/assets/32c05ba0-0033-4c2d-982c-e5f652cee314" />
+<img width="940" height="237" alt="image" src="https://github.com/user-attachments/assets/80f92521-9de9-496f-be57-8e98c0a44384" />
+
 
 ## 11 | Attach the Volume
 
 Go to **Volumes** → Check the volume whatever you created here, select whether my `Webvol` is there or not → Next select the created volume (Checkbox) → Go to **Actions** → **Attach Volume** → Select current running instance (for example, whatever you created recently in AWS instances) → Select Device Name `/dev/sdf` → Click on **Attach Volume**.
 
 Check the below images for reference.
+<img width="940" height="240" alt="image" src="https://github.com/user-attachments/assets/1019b460-5d59-48e9-bfc5-84b2f24f26dc" />
+<img width="940" height="343" alt="image" src="https://github.com/user-attachments/assets/bcbeeddf-6067-43e7-b85e-39486d69a637" />
 
 ## 12 | How to Check the Volume Attached or Not
 
 Go to **Instances** → Click on the instance you are using → Go to **Storage**.
+<img width="940" height="359" alt="image" src="https://github.com/user-attachments/assets/f1d88ede-72d9-4799-9c08-9b20cc6ac649" />
 
 ---
 
@@ -576,6 +584,7 @@ If the process is running we cannot unmount it. We must stop the process then un
 ---
 
 # Part 28 | From User Interface
+<img width="940" height="404" alt="image" src="https://github.com/user-attachments/assets/d8e008a6-c058-4dc2-8eec-27048019c1a7" />
 
 When the volume is detached then only we can delete the extra volume.
 
@@ -596,6 +605,7 @@ After deleting the volumes, you must delete from the vim also.
 ```bash
 vi /etc/fstab
 ```
+<img width="553" height="150" alt="image" src="https://github.com/user-attachments/assets/f3d8424a-0179-45f7-bdcf-b9bf9edf5496" />
 
 From the vim editor we must delete whatever we added:
 
@@ -618,6 +628,7 @@ Snapshot is nothing but backup of the volume.
 
 A snapshot in AWS (specifically an EBS snapshot) is a point-in-time backup of an Amazon EBS volume.
 
+
 ### Snapshots (Backup)
 
 - A Snapshot is a point-in-time backup of an EBS volume.
@@ -625,7 +636,7 @@ A snapshot in AWS (specifically an EBS snapshot) is a point-in-time backup of an
 - Snapshots are stored in S3 and can be used to recreate volumes later.
 
 ---
-
+<img width="553" height="150" alt="image" src="https://github.com/user-attachments/assets/3092ec11-1c59-45e5-9f82-f8aaa5fd8a29" />
 # Part 30 | Distribution and Package Manager
 
 To know the detailed information (name, version, etc.) about the distribution, we use:
