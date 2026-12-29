@@ -120,8 +120,13 @@ Even if Block Public Access is disabled, objects may still not be public. You ne
 - Enable Versioning:
   1. Go to bucket → Properties → Bucket Versioning → edit→ Enable→Save changes
 - Deleted objects remain as previous versions
-- click on Show Version enable
+- <img width="940" height="113" alt="image" src="https://github.com/user-attachments/assets/11e12e1b-4388-4366-a792-c82031a20edb" />
+
+
+- <img width="245" height="67" alt="image" src="https://github.com/user-attachments/assets/cbf3826d-a53c-4923-9523-fe5f1f0e9a82" /> click on Show Version enable
 - Show Versions: Click Show versions in the bucket to view old objects
+- <img width="940" height="161" alt="image" src="https://github.com/user-attachments/assets/bab3b934-32fb-4517-bab4-36452667f2a0" />
+
 - Later select the Delete maker object and permently delete it
 - Then select the mp4 file delete it
 
@@ -550,6 +555,7 @@ Enable:
 ✔ Delete incomplete multipart uploads
 
 (No number of days needed unless AWS asks; usually enabled by default.)
+<img width="940" height="403" alt="image" src="https://github.com/user-attachments/assets/fa15649c-9881-4b4b-9b12-6699100040d5" />
 
 ---
 
