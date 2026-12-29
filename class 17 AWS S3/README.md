@@ -808,12 +808,17 @@ Now test:
 <text color="success" weight="medium">This proves the Access Point works and provides access separately from the bucket.</text>
 
 ---
+<img width="940" height="522" alt="image" src="https://github.com/user-attachments/assets/c610325f-d1ec-4903-b4dc-acf0d8f6a986" />
 
 ## IAM User Policy
+<img width="834" height="578" alt="image" src="https://github.com/user-attachments/assets/5acda085-8bc0-4f77-be80-8b8a8d0219f2" />
 
 ## Bucket Policy
+<img width="940" height="467" alt="image" src="https://github.com/user-attachments/assets/e69a31f5-d53a-487e-8c66-b89a4241f030" />
 
 ## Access Point Policy
+<img width="940" height="337" alt="image" src="https://github.com/user-attachments/assets/ac105b9b-86b7-42f8-b744-05afc25863de" />
+
 
 ### Policy 1 (List & AccessPoint Permissions — for iam user)
 
