@@ -2311,19 +2311,6 @@ git push
 10. Merge into main
 ```
 
-### Recommended Practices
-
-- Use meaningful commit messages.
-- Create separate branches for different features.
-- Check `git status` before committing.
-- Pull or fetch updates before starting work with a team.
-- Review changes before merging.
-- Avoid committing passwords, API keys, or tokens.
-- Use `.gitignore` for files that should not be tracked.
-- Do not force-push to shared branches unless the team explicitly agrees.
-- Keep the `main` branch stable.
-- Use Pull Requests for team code review.
-
 ---
 
 # 74. Final Learning Outcomes
@@ -2352,48 +2339,3 @@ After completing this practical, students should be able to:
 
 ---
 
-# 75. Practice Questions for Students
-
-### Basic Questions
-
-1. What is Git?
-2. What is the difference between Git and GitHub?
-3. What is a repository?
-4. What is the purpose of `git init`?
-5. What is the purpose of `git clone`?
-6. What is the staging area?
-7. What is a commit?
-8. What is the purpose of `git status`?
-
-### Intermediate Questions
-
-1. What is the difference between `git add` and `git commit`?
-2. What is the difference between `git push` and `git pull`?
-3. What is the difference between `git fetch` and `git pull`?
-4. Why do developers create branches?
-5. What is a Pull Request?
-6. What is the difference between merging locally and merging through GitHub?
-7. What happens when you delete a local branch?
-8. What is the purpose of `git stash`?
-
-### Practical Tasks
-
-1. Create a local directory named `student-project`.
-2. Initialize it as a Git repository.
-3. Create `README.md` and `index.html`.
-4. Stage and commit both files.
-5. Create a GitHub repository.
-6. Connect the local repository to GitHub.
-7. Push the `main` branch.
-8. Create a branch named `feature/login`.
-9. Add a `login.html` file.
-10. Commit and push the feature branch.
-11. Create a Pull Request from `feature/login` to `main`.
-12. Review and merge the Pull Request.
-13. Verify the merged file in `main`.
-
----
-
-**End of Git and GitHub Practical Guide**
-
-**Next Topic:** Git Branching Strategies, Merge Conflicts, Git Rebase, `.gitignore`, and GitHub Actions.
