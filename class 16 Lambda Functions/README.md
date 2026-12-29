@@ -166,6 +166,7 @@ Example:
 Every day at 8 PM UTC
 
 UTC mins hours cron ( mins hours DayofMonth Month Dayofweek year)
+<img width="940" height="185" alt="image" src="https://github.com/user-attachments/assets/94db1c49-fa83-4f31-bbac-eea62e91cf64" />
 
 - Next
 - Under Select targets →
