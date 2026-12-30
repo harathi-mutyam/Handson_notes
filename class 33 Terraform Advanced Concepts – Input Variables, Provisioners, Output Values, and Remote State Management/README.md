@@ -1,6 +1,7 @@
 # Terraform Advanced Concepts – Input Variables, Provisioners, Output Values, and Remote State Management
+
 # Organised Notes
-# Terraform Session 37 & 38 – Advanced Hands-on Practical Notes
+# Advanced Hands-on Practical Notes
 
 ## Topics Covered
 
