@@ -1,5 +1,7 @@
 # AWS Auto Scaling Using an Application Load Balancer (ALB) with Terraform – Hands-on Practical Notes
 
+# AWS Auto Scaling using an ALB without modules
+
 ## 1. Create a Project Folder
 
 Open Git Bash terminal.
