@@ -21,7 +21,7 @@
 
 ---
 
-# Session 37 – Terraform Variables and Provisioners
+# Terraform Variables and Provisioners
 
 ## 1. Understanding Terraform Input Variables
 
@@ -621,7 +621,7 @@ This configuration creates the IAM user only. It does not automatically attach p
 
 ---
 
-# Session 38 – Terraform Outputs and Remote State
+# Terraform Outputs and Remote State
 
 ## 8. Understanding Terraform Output Blocks
 
